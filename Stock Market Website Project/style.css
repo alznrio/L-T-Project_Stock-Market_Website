@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+}
+
+header h1 {
+    margin: 0;
+}
+
+.stock-card {
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.stock-card:hover {
+    transform: scale(1.05);
+}
+
+.stock-price-up {
+    color: green;
+    font-weight: bold;
+}
+
+.stock-price-down {
+    color: red;
+    font-weight: bold;
+}
